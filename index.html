@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pranav Kiran Kumbhar | Portfolio Resume</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: white;
+    }
+    header {
+      text-align: center;
+      padding: 50px 20px;
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(10px);
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+      color: #38bdf8;
+    }
+    header p, header a {
+      font-size: 1.1rem;
+      color: #e2e8f0;
+      text-decoration: none;
+      display: block;
+      margin: 5px 0;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: #0f172a;
+      padding: 15px;
+      position: sticky;
+      top: 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover { color: #38bdf8; }
+    section {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 30px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 15px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    }
+    h2 {
+      color: #38bdf8;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #38bdf8;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+    ul { margin-left: 20px; }
+    .project {
+      margin-bottom: 20px;
+      padding: 15px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+    .project:hover { transform: scale(1.02); }
+    .skills span {
+      display: inline-block;
+      background: #38bdf8;
+      color: black;
+      padding: 8px 15px;
+      margin: 5px;
+      border-radius: 20px;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+      background: #0f172a;
+      color: #94a3b8;
+    }
+    button {
+      margin-top: 20px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 8px;
+      background: #38bdf8;
+      font-size: 1rem;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #0ea5e9;
+      transform: translateY(-2px);
+    }
+    @media (max-width: 768px) {
+      header h1 { font-size: 2rem; }
+      nav { flex-wrap: wrap; }
+      section { margin: 15px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Pranav Kiran Kumbhar</h1>
+  <p>Engineering Student | Software Developer</p>
+  <a href="mailto:pranavkumbhar6866@gmail.com">pranavkumbhar6866@gmail.com</a>
+  <p>📞 9404932863</p>
+  <a href="https://github.com/Pranavkumbhar30" target="_blank">GitHub Profile</a>
+</header>
+
+<nav>
+  <a href="#objective">Objective</a>
+  <a href="#education">Education</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#activities">Activities</a>
+</nav>
+
+<section id="objective">
+  <h2>Objective</h2>
+  <p>Engineering student passionate about coding and technology, seeking an entry-level opportunity to apply technical skills and gain industry experience.</p>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <ul>
+    <li><strong>KDSH, Patan</strong> - HSC (2021) | 85%</li>
+    <li><strong>Balasaheb Desai College, Patan</strong> - SSC (2023) | 52%</li>
+    <li><strong>TKIET, Warnanagar</strong> - Computer Science & Engineering (2025) | CGPA: 7.3</li>
+  </ul>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>MySQL</span>
+    <span>Database Management</span>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="project" onclick="toggleProject('geodeals-details')">
+    <h3>GEODEALS</h3>
+    <p>A secure land buying and selling platform.</p>
+    <div id="geodeals-details" style="display:none; margin-top:15px;">
+      <h4>Project Overview</h4>
+      <p>GEODEALS is a real-estate management platform designed to simplify land transactions by allowing sellers to list properties and buyers to securely browse and purchase them.</p>
+      <h4>Project Information</h4>
+      <p>The system includes user authentication, land listing management, seller and buyer verification, and transaction security features.</p>
+      <h4>Scope</h4>
+      <p>Useful for digitalizing property transactions, reducing fraud, and creating a transparent marketplace for land deals.</p>
+      <h4>Motivation</h4>
+      <p>Built to solve challenges in traditional land trading systems by improving accessibility, trust, and efficiency.</p>
+      <h4>Code Structure</h4>
+      <ul>
+        <li>User Authentication Module</li>
+        <li>Land Listing Module</li>
+        <li>Buy/Sell Dashboard</li>
+        <li>File Handling for Data Storage</li>
+        <li>Security & Verification System</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="project" onclick="toggleProject('auditorium-details')">
+    <h3>Auditorium Handling System</h3>
+    <p>A software system for booking and managing auditorium events.</p>
+    <div id="auditorium-details" style="display:none; margin-top:15px;">
+      <h4>Project Overview</h4>
+      <p>This project manages auditorium reservations, event scheduling, and resource allocation efficiently for institutions or organizations.</p>
+      <h4>Project Information</h4>
+      <p>It handles booking requests, event details, user management, and schedule conflict prevention.</p>
+      <h4>Scope</h4>
+      <p>Applicable for colleges, seminar halls, and event spaces to automate booking workflows.</p>
+      <h4>Motivation</h4>
+      <p>Created to eliminate manual booking confusion and improve scheduling transparency.</p>
+      <h4>Code Structure</h4>
+      <ul>
+        <li>User Login System</li>
+        <li>Booking Management Module</li>
+        <li>Schedule Tracking</li>
+        <li>Admin Dashboard</li>
+        <li>Data Management System</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="project" onclick="toggleProject('hostel-details')">
+    <h3>Smart Hostel Grievance System</h3>
+    <p>A full-stack grievance management platform for hostel complaint handling.</p>
+    <div id="hostel-details" style="display:none; margin-top:15px;">
+      <h4>Project Overview</h4>
+      <p>A role-based complaint management system developed using React, Node.js, Express, and MongoDB to streamline hostel issue reporting and resolution for students, workers, admins, and super admins.</p>
+      <h4>Project Information</h4>
+      <p>Features include secure JWT authentication, complaint registration with image uploads, admin analytics, worker assignment, auto-priority escalation, complaint tracking, and system-wide monitoring dashboards.</p>
+      <h4>Scope</h4>
+      <p>Suitable for educational institutions and hostels to digitize grievance processes, improve maintenance efficiency, and ensure accountability through transparent workflows.</p>
+      <h4>Motivation</h4>
+      <p>Designed to replace inefficient manual complaint systems with a modern digital platform that improves complaint handling speed, organization, and communication between all hostel stakeholders.</p>
+      <h4>Code Structure</h4>
+      <ul>
+        <li>Frontend: React + Vite + Tailwind CSS</li>
+        <li>Backend: Node.js + Express REST APIs</li>
+        <li>Database: MongoDB with User & Complaint Schemas</li>
+        <li>Authentication: JWT Role-Based Security</li>
+        <li>File Upload: Multer</li>
+        <li>Cron Jobs for Auto Priority Updates</li>
+        <li>Dashboard Modules for Student/Admin/Worker/Super Admin</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Additional Information</h2>
+  <p>I am a Third-year Computer Engineering student at Tatyasaheb Kore Institute of Engineering and Technology, Warnanagar, with strong interest in software development. Skilled in C, C++, Python, and Java basics, with frontend and backend exposure.</p>
+</section>
+
+<section>
+  <h2>Languages</h2>
+  <ul>
+    <li>Hindi</li>
+    <li>English</li>
+    <li>Marathi</li>
+  </ul>
+</section>
+
+<section id="activities">
+  <h2>Activities</h2>
+  <ul>
+    <li>Technical Coordinator in ACES</li>
+    <li>Member of Horizon (English Section)</li>
+    <li>Member in IEDC</li>
+  </ul>
+</section>
+
+<footer>
+  <p>© 2026 Pranav Kiran Kumbhar | Designed as Personal Portfolio</p>
+</footer>
+
+<script>
+
+  document.querySelectorAll('nav a').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      e.preventDefault();
+      document.querySelector(this.getAttribute('href')).scrollIntoView({
+        behavior: 'smooth'
+      });
+    });
+  });
+
+  function toggleProject(projectId) {
+    const project = document.getElementById(projectId);
+    if (project.style.display === 'none' || project.style.display === '') {
+      project.style.display = 'block';
+    } else {
+      project.style.display = 'none';
+    }
+  }
+</script>
+
+</body>
+</html>
